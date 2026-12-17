@@ -1,0 +1,213 @@
+[
+  {
+    "id": "general-real",
+    "release": "demo-explanations-v1",
+    "data_version": {
+      "schema": "1.0.0",
+      "dataset": "mrdf-demo-scenarios",
+      "version": "1.0.0",
+      "generator": "sprint2.visualization.generate",
+      "generator_version": "1.0.0",
+      "seed": 2602
+    },
+    "request_sha256": "e375cf2eceba72d8c774bfb7c3c50598e0acde1da00f7cd27b6e67e344312545",
+    "prompt_version": "general.de.v1",
+    "prompt_sha256": "cabceeeb57fe2c67c618c7337d22d82048e0780621b2784ef63d7ce6031ffce0",
+    "model": "qwen3.5:4b",
+    "model_digest": "7f3251fa6878a78a606bcb3c074283306e5ad2ea411a7774a9dd98a4bc7f2d13",
+    "runtime_version": "0.40.19",
+    "generation_seed": 2602,
+    "generated_at": "2026-12-09T19:39:18.927891Z",
+    "draft": {
+      "kind": "general",
+      "reported_label": "real",
+      "interpretation": "Die vorliegende Empfehlung stellt eine künstlich generierte Entscheidung zwischen zwei Kategorien dar. Aus diesem binären Ergebnis lässt sich keine inhaltliche Begründung ableiten."
+    }
+  },
+  {
+    "id": "data-demo-01",
+    "release": "demo-explanations-v1",
+    "data_version": {
+      "schema": "1.0.0",
+      "dataset": "mrdf-demo-scenarios",
+      "version": "1.0.0",
+      "generator": "sprint2.visualization.generate",
+      "generator_version": "1.0.0",
+      "seed": 2602
+    },
+    "request_sha256": "5642126e56d94d31108b688009ebefe7d1dee6aee5837ff9d969e525d5315ec4",
+    "prompt_version": "data-based.de.v1",
+    "prompt_sha256": "a16b2364f10fb72b0a3405b9007b19d6f9957ce57f3d0ea4e34e185ce7ae5c38",
+    "model": "qwen3.5:4b",
+    "model_digest": "7f3251fa6878a78a606bcb3c074283306e5ad2ea411a7774a9dd98a4bc7f2d13",
+    "runtime_version": "0.40.19",
+    "generation_seed": 2602,
+    "generated_at": "2026-12-09T19:39:37.936611Z",
+    "draft": {
+      "kind": "data_based",
+      "interpretation": "Ohne markierten Abschnitt gibt es keinen bevorzugten Zeitpunkt zum Nachsehen. Ein eigenes Urteil über den ganzen Clip bleibt sinnvoll.",
+      "reported_labels": {
+        "audio": "real",
+        "video": "real",
+        "multimodal": "real"
+      },
+      "intervals": []
+    }
+  },
+  {
+    "id": "general-fake",
+    "release": "demo-explanations-v1",
+    "data_version": {
+      "schema": "1.0.0",
+      "dataset": "mrdf-demo-scenarios",
+      "version": "1.0.0",
+      "generator": "sprint2.visualization.generate",
+      "generator_version": "1.0.0",
+      "seed": 2602
+    },
+    "request_sha256": "6962affa3ce5d79c6e03b16aceb29376e0288e8c786ecb27ff4f4e8d78a639fc",
+    "prompt_version": "general.de.v1",
+    "prompt_sha256": "cabceeeb57fe2c67c618c7337d22d82048e0780621b2784ef63d7ce6031ffce0",
+    "model": "qwen3.5:4b",
+    "model_digest": "7f3251fa6878a78a606bcb3c074283306e5ad2ea411a7774a9dd98a4bc7f2d13",
+    "runtime_version": "0.40.19",
+    "generation_seed": 2602,
+    "generated_at": "2026-12-09T19:39:43.064638Z",
+    "draft": {
+      "kind": "general",
+      "reported_label": "fake",
+      "interpretation": "Diese Empfehlung drückt eine Wahl zwischen zwei möglichen Einordnungen aus. Aus dieser binären Entscheidung lässt sich keine Begründung ableiten."
+    }
+  },
+  {
+    "id": "data-demo-02",
+    "release": "demo-explanations-v1",
+    "data_version": {
+      "schema": "1.0.0",
+      "dataset": "mrdf-demo-scenarios",
+      "version": "1.0.0",
+      "generator": "sprint2.visualization.generate",
+      "generator_version": "1.0.0",
+      "seed": 2602
+    },
+    "request_sha256": "c41de607e388abc202adda4518587802468006ccc69265e3bc24c26e0e09b134",
+    "prompt_version": "data-based.de.v1",
+    "prompt_sha256": "a16b2364f10fb72b0a3405b9007b19d6f9957ce57f3d0ea4e34e185ce7ae5c38",
+    "model": "qwen3.5:4b",
+    "model_digest": "7f3251fa6878a78a606bcb3c074283306e5ad2ea411a7774a9dd98a4bc7f2d13",
+    "runtime_version": "0.40.19",
+    "generation_seed": 2602,
+    "generated_at": "2026-12-09T19:40:04.289957Z",
+    "draft": {
+      "kind": "data_based",
+      "interpretation": "Beim erneuten Ansehen kannst du dich zunächst auf den Ton konzentrieren. Das Signal in einem Abschnitt erklärt das Gesamturteil nicht.",
+      "reported_labels": {
+        "audio": "fake",
+        "video": "real",
+        "multimodal": "fake"
+      },
+      "intervals": [
+        "i1"
+      ]
+    }
+  },
+  {
+    "id": "data-demo-03",
+    "release": "demo-explanations-v1",
+    "data_version": {
+      "schema": "1.0.0",
+      "dataset": "mrdf-demo-scenarios",
+      "version": "1.0.0",
+      "generator": "sprint2.visualization.generate",
+      "generator_version": "1.0.0",
+      "seed": 2602
+    },
+    "request_sha256": "23871e8cc6713f751b7461c2b3173d3ddf91e82b9ee409da28627ba13c4b4f05",
+    "prompt_version": "data-based.de.v1",
+    "prompt_sha256": "a16b2364f10fb72b0a3405b9007b19d6f9957ce57f3d0ea4e34e185ce7ae5c38",
+    "model": "qwen3.5:4b",
+    "model_digest": "7f3251fa6878a78a606bcb3c074283306e5ad2ea411a7774a9dd98a4bc7f2d13",
+    "runtime_version": "0.40.19",
+    "generation_seed": 2602,
+    "generated_at": "2026-12-09T19:40:25.650288Z",
+    "draft": {
+      "kind": "data_based",
+      "interpretation": "Ein lokaler Hinweis im Bild und ein Urteil über den ganzen Clip können nebeneinanderstehen. Sieh dir die markierte Stelle an und prüfe anschließend deine eigene Einschätzung.",
+      "reported_labels": {
+        "audio": "real",
+        "video": "real",
+        "multimodal": "real"
+      },
+      "intervals": [
+        "i1"
+      ]
+    }
+  },
+  {
+    "id": "data-demo-04",
+    "release": "demo-explanations-v1",
+    "data_version": {
+      "schema": "1.0.0",
+      "dataset": "mrdf-demo-scenarios",
+      "version": "1.0.0",
+      "generator": "sprint2.visualization.generate",
+      "generator_version": "1.0.0",
+      "seed": 2602
+    },
+    "request_sha256": "d5ab349ad23c75180aaa24568e565d65126443f5c6b271308be5ad0cdcdbce6b",
+    "prompt_version": "data-based.de.v1",
+    "prompt_sha256": "a16b2364f10fb72b0a3405b9007b19d6f9957ce57f3d0ea4e34e185ce7ae5c38",
+    "model": "qwen3.5:4b",
+    "model_digest": "7f3251fa6878a78a606bcb3c074283306e5ad2ea411a7774a9dd98a4bc7f2d13",
+    "runtime_version": "0.40.19",
+    "generation_seed": 2602,
+    "generated_at": "2026-12-09T19:40:47.442447Z",
+    "draft": {
+      "kind": "data_based",
+      "interpretation": "Sieh dir den gemeinsam markierten Abschnitt mit Ton und Bild an. Die Überlappung hilft dir, den Zeitpunkt zu finden, an dem sich beide Signale prüfen lassen.",
+      "reported_labels": {
+        "audio": "fake",
+        "video": "fake",
+        "multimodal": "fake"
+      },
+      "intervals": [
+        "i1",
+        "i2",
+        "i3"
+      ]
+    }
+  },
+  {
+    "id": "data-demo-05",
+    "release": "demo-explanations-v1",
+    "data_version": {
+      "schema": "1.0.0",
+      "dataset": "mrdf-demo-scenarios",
+      "version": "1.0.0",
+      "generator": "sprint2.visualization.generate",
+      "generator_version": "1.0.0",
+      "seed": 2602
+    },
+    "request_sha256": "423bd1af1d19b3f52f8e5a9606827ec83dede47408482f335bf9babdcfa05fe3",
+    "prompt_version": "data-based.de.v1",
+    "prompt_sha256": "a16b2364f10fb72b0a3405b9007b19d6f9957ce57f3d0ea4e34e185ce7ae5c38",
+    "model": "qwen3.5:4b",
+    "model_digest": "7f3251fa6878a78a606bcb3c074283306e5ad2ea411a7774a9dd98a4bc7f2d13",
+    "runtime_version": "0.40.19",
+    "generation_seed": 2602,
+    "generated_at": "2026-12-09T19:41:08.162988Z",
+    "draft": {
+      "kind": "data_based",
+      "interpretation": "Überprüfe die markierten Ton- und Bildstellen einzeln. Halte die zeitlichen Hinweise vom eigenständigen Gesamturteil getrennt.",
+      "reported_labels": {
+        "audio": "real",
+        "video": "real",
+        "multimodal": "fake"
+      },
+      "intervals": [
+        "i1",
+        "i2"
+      ]
+    }
+  }
+]

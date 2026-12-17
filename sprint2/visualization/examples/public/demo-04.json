@@ -1,0 +1,955 @@
+{
+  "schema_version": "1.0.0",
+  "scenario_id": "demo-04",
+  "video": {
+    "id": "demo-timing-fixture",
+    "file_ref": "media/demo-timing.mp4",
+    "duration_ms": 8000,
+    "frame_rate": {
+      "numerator": 25,
+      "denominator": 1
+    },
+    "frame_count": 200
+  },
+  "timebase": {
+    "kind": "demo_cfr_grid_v1",
+    "crop_start_source_step_index": {
+      "audio": 5,
+      "video": 5
+    },
+    "step_stride_frames": 5
+  },
+  "provenance": {
+    "kind": "simulated_study",
+    "logit_source": "simulation",
+    "dataset": {
+      "id": "mrdf-demo-scenarios",
+      "version": "1.0.0"
+    },
+    "generator": {
+      "name": "sprint2.visualization.generate",
+      "version": "1.0.0",
+      "seed": 2602
+    },
+    "fusion_transformer_layers": null
+  },
+  "class_order": [
+    "fake",
+    "real"
+  ],
+  "modalities": {
+    "audio": {
+      "valid_mask": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "steps": [
+        {
+          "model_step_index": 0,
+          "timing": {
+            "source_step_index": 5,
+            "frame_index": 25,
+            "start_ms": 1000,
+            "end_ms": 1200
+          },
+          "logits": [
+            -0.583556,
+            0.700994
+          ],
+          "fake_score": 0.2167767083284795
+        },
+        {
+          "model_step_index": 1,
+          "timing": {
+            "source_step_index": 6,
+            "frame_index": 30,
+            "start_ms": 1200,
+            "end_ms": 1400
+          },
+          "logits": [
+            -0.511678,
+            0.814082
+          ],
+          "fake_score": 0.20986157581676465
+        },
+        {
+          "model_step_index": 2,
+          "timing": {
+            "source_step_index": 7,
+            "frame_index": 35,
+            "start_ms": 1400,
+            "end_ms": 1600
+          },
+          "logits": [
+            -0.71346,
+            0.521289
+          ],
+          "fake_score": 0.22535132065831026
+        },
+        {
+          "model_step_index": 3,
+          "timing": {
+            "source_step_index": 8,
+            "frame_index": 40,
+            "start_ms": 1600,
+            "end_ms": 1800
+          },
+          "logits": [
+            -0.907443,
+            0.371591
+          ],
+          "fake_score": 0.21771470301332238
+        },
+        {
+          "model_step_index": 4,
+          "timing": {
+            "source_step_index": 9,
+            "frame_index": 45,
+            "start_ms": 1800,
+            "end_ms": 2000
+          },
+          "logits": [
+            1.536513,
+            -0.962227
+          ],
+          "fake_score": 0.9240534420767993
+        },
+        {
+          "model_step_index": 5,
+          "timing": {
+            "source_step_index": 10,
+            "frame_index": 50,
+            "start_ms": 2000,
+            "end_ms": 2200
+          },
+          "logits": [
+            0.970572,
+            -1.551502
+          ],
+          "fake_score": 0.9256748739406979
+        },
+        {
+          "model_step_index": 6,
+          "timing": {
+            "source_step_index": 11,
+            "frame_index": 55,
+            "start_ms": 2200,
+            "end_ms": 2400
+          },
+          "logits": [
+            1.136522,
+            -1.311909
+          ],
+          "fake_score": 0.9204466371428285
+        },
+        {
+          "model_step_index": 7,
+          "timing": {
+            "source_step_index": 12,
+            "frame_index": 60,
+            "start_ms": 2400,
+            "end_ms": 2600
+          },
+          "logits": [
+            1.20229,
+            -1.591389
+          ],
+          "fake_score": 0.9423332918603262
+        },
+        {
+          "model_step_index": 8,
+          "timing": {
+            "source_step_index": 13,
+            "frame_index": 65,
+            "start_ms": 2600,
+            "end_ms": 2800
+          },
+          "logits": [
+            1.087747,
+            -1.694584
+          ],
+          "fake_score": 0.941713522914098
+        },
+        {
+          "model_step_index": 9,
+          "timing": {
+            "source_step_index": 14,
+            "frame_index": 70,
+            "start_ms": 2800,
+            "end_ms": 3000
+          },
+          "logits": [
+            1.10721,
+            -1.615845
+          ],
+          "fake_score": 0.9383734372820886
+        },
+        {
+          "model_step_index": 10,
+          "timing": {
+            "source_step_index": 15,
+            "frame_index": 75,
+            "start_ms": 3000,
+            "end_ms": 3200
+          },
+          "logits": [
+            1.03927,
+            -1.673879
+          ],
+          "fake_score": 0.9377980921406605
+        },
+        {
+          "model_step_index": 11,
+          "timing": {
+            "source_step_index": 16,
+            "frame_index": 80,
+            "start_ms": 3200,
+            "end_ms": 3400
+          },
+          "logits": [
+            1.382706,
+            -1.023676
+          ],
+          "fake_score": 0.9173126700943728
+        },
+        {
+          "model_step_index": 12,
+          "timing": {
+            "source_step_index": 17,
+            "frame_index": 85,
+            "start_ms": 3400,
+            "end_ms": 3600
+          },
+          "logits": [
+            1.478325,
+            -1.012516
+          ],
+          "fake_score": 0.9234972405375366
+        },
+        {
+          "model_step_index": 13,
+          "timing": {
+            "source_step_index": 18,
+            "frame_index": 90,
+            "start_ms": 3600,
+            "end_ms": 3800
+          },
+          "logits": [
+            1.367869,
+            -1.22584
+          ],
+          "fake_score": 0.930455602514049
+        },
+        {
+          "model_step_index": 14,
+          "timing": {
+            "source_step_index": 19,
+            "frame_index": 95,
+            "start_ms": 3800,
+            "end_ms": 4000
+          },
+          "logits": [
+            1.056424,
+            -1.634213
+          ],
+          "fake_score": 0.9364718887919972
+        },
+        {
+          "model_step_index": 15,
+          "timing": {
+            "source_step_index": 20,
+            "frame_index": 100,
+            "start_ms": 4000,
+            "end_ms": 4200
+          },
+          "logits": [
+            1.21048,
+            -1.362747
+          ],
+          "fake_score": 0.9291185119471441
+        },
+        {
+          "model_step_index": 16,
+          "timing": {
+            "source_step_index": 21,
+            "frame_index": 105,
+            "start_ms": 4200,
+            "end_ms": 4400
+          },
+          "logits": [
+            1.130917,
+            -1.555834
+          ],
+          "fake_score": 0.9362403092543914
+        },
+        {
+          "model_step_index": 17,
+          "timing": {
+            "source_step_index": 22,
+            "frame_index": 110,
+            "start_ms": 4400,
+            "end_ms": 4600
+          },
+          "logits": [
+            1.564064,
+            -1.090464
+          ],
+          "fake_score": 0.9342895234947862
+        },
+        {
+          "model_step_index": 18,
+          "timing": {
+            "source_step_index": 23,
+            "frame_index": 115,
+            "start_ms": 4600,
+            "end_ms": 4800
+          },
+          "logits": [
+            -0.886434,
+            0.477661
+          ],
+          "fake_score": 0.20357556350810432
+        },
+        {
+          "model_step_index": 19,
+          "timing": {
+            "source_step_index": 24,
+            "frame_index": 120,
+            "start_ms": 4800,
+            "end_ms": 5000
+          },
+          "logits": [
+            -0.868879,
+            0.306766
+          ],
+          "fake_score": 0.23583614013894605
+        },
+        {
+          "model_step_index": 20,
+          "timing": {
+            "source_step_index": 25,
+            "frame_index": 125,
+            "start_ms": 5000,
+            "end_ms": 5200
+          },
+          "logits": [
+            -0.962519,
+            0.475874
+          ],
+          "fake_score": 0.19179432507712096
+        },
+        {
+          "model_step_index": 21,
+          "timing": {
+            "source_step_index": 26,
+            "frame_index": 130,
+            "start_ms": 5200,
+            "end_ms": 5400
+          },
+          "logits": [
+            -0.566018,
+            0.80662
+          ],
+          "fake_score": 0.20219397218493235
+        },
+        {
+          "model_step_index": 22,
+          "timing": {
+            "source_step_index": 27,
+            "frame_index": 135,
+            "start_ms": 5400,
+            "end_ms": 5600
+          },
+          "logits": [
+            -0.361604,
+            0.819692
+          ],
+          "fake_score": 0.23481925200642867
+        },
+        {
+          "model_step_index": 23,
+          "timing": {
+            "source_step_index": 28,
+            "frame_index": 140,
+            "start_ms": 5600,
+            "end_ms": 5800
+          },
+          "logits": [
+            -0.57207,
+            0.674373
+          ],
+          "fake_score": 0.2233164798342091
+        },
+        {
+          "model_step_index": 24,
+          "timing": {
+            "source_step_index": 29,
+            "frame_index": 145,
+            "start_ms": 5800,
+            "end_ms": 6000
+          },
+          "logits": [
+            -0.244452,
+            0.894123
+          ],
+          "fake_score": 0.24258208877193127
+        },
+        {
+          "model_step_index": 25,
+          "timing": null,
+          "logits": [
+            0.0,
+            0.0
+          ],
+          "fake_score": null
+        },
+        {
+          "model_step_index": 26,
+          "timing": null,
+          "logits": [
+            0.0,
+            0.0
+          ],
+          "fake_score": null
+        },
+        {
+          "model_step_index": 27,
+          "timing": null,
+          "logits": [
+            0.0,
+            0.0
+          ],
+          "fake_score": null
+        }
+      ]
+    },
+    "video": {
+      "valid_mask": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "steps": [
+        {
+          "model_step_index": 0,
+          "timing": {
+            "source_step_index": 5,
+            "frame_index": 25,
+            "start_ms": 1000,
+            "end_ms": 1200
+          },
+          "logits": [
+            -0.604089,
+            0.876677
+          ],
+          "fake_score": 0.1853117473971746
+        },
+        {
+          "model_step_index": 1,
+          "timing": {
+            "source_step_index": 6,
+            "frame_index": 30,
+            "start_ms": 1200,
+            "end_ms": 1400
+          },
+          "logits": [
+            -0.485201,
+            0.764469
+          ],
+          "fake_score": 0.22275726863238682
+        },
+        {
+          "model_step_index": 2,
+          "timing": {
+            "source_step_index": 7,
+            "frame_index": 35,
+            "start_ms": 1400,
+            "end_ms": 1600
+          },
+          "logits": [
+            -0.408216,
+            0.87723
+          ],
+          "fake_score": 0.21662461996174456
+        },
+        {
+          "model_step_index": 3,
+          "timing": {
+            "source_step_index": 8,
+            "frame_index": 40,
+            "start_ms": 1600,
+            "end_ms": 1800
+          },
+          "logits": [
+            -0.40882,
+            0.785812
+          ],
+          "fake_score": 0.23243153003156186
+        },
+        {
+          "model_step_index": 4,
+          "timing": {
+            "source_step_index": 9,
+            "frame_index": 45,
+            "start_ms": 1800,
+            "end_ms": 2000
+          },
+          "logits": [
+            -0.336844,
+            0.940556
+          ],
+          "fake_score": 0.21799312610333288
+        },
+        {
+          "model_step_index": 5,
+          "timing": {
+            "source_step_index": 10,
+            "frame_index": 50,
+            "start_ms": 2000,
+            "end_ms": 2200
+          },
+          "logits": [
+            -0.901863,
+            0.584761
+          ],
+          "fake_score": 0.1844289873431978
+        },
+        {
+          "model_step_index": 6,
+          "timing": {
+            "source_step_index": 11,
+            "frame_index": 55,
+            "start_ms": 2200,
+            "end_ms": 2400
+          },
+          "logits": [
+            -0.38098,
+            1.07306
+          ],
+          "fake_score": 0.18938058465051746
+        },
+        {
+          "model_step_index": 7,
+          "timing": {
+            "source_step_index": 12,
+            "frame_index": 60,
+            "start_ms": 2400,
+            "end_ms": 2600
+          },
+          "logits": [
+            -0.533583,
+            0.876505
+          ],
+          "fake_score": 0.1962201768266767
+        },
+        {
+          "model_step_index": 8,
+          "timing": {
+            "source_step_index": 13,
+            "frame_index": 65,
+            "start_ms": 2600,
+            "end_ms": 2800
+          },
+          "logits": [
+            -0.874151,
+            0.551887
+          ],
+          "fake_score": 0.19371676045955952
+        },
+        {
+          "model_step_index": 9,
+          "timing": {
+            "source_step_index": 14,
+            "frame_index": 70,
+            "start_ms": 2800,
+            "end_ms": 3000
+          },
+          "logits": [
+            -0.764776,
+            0.581485
+          ],
+          "fake_score": 0.2064823248251986
+        },
+        {
+          "model_step_index": 10,
+          "timing": {
+            "source_step_index": 15,
+            "frame_index": 75,
+            "start_ms": 3000,
+            "end_ms": 3200
+          },
+          "logits": [
+            0.931011,
+            -1.470021
+          ],
+          "fake_score": 0.9169059648207122
+        },
+        {
+          "model_step_index": 11,
+          "timing": {
+            "source_step_index": 16,
+            "frame_index": 80,
+            "start_ms": 3200,
+            "end_ms": 3400
+          },
+          "logits": [
+            1.064243,
+            -1.717996
+          ],
+          "fake_score": 0.9417084729058232
+        },
+        {
+          "model_step_index": 12,
+          "timing": {
+            "source_step_index": 17,
+            "frame_index": 85,
+            "start_ms": 3400,
+            "end_ms": 3600
+          },
+          "logits": [
+            1.179354,
+            -1.438292
+          ],
+          "fake_score": 0.9319886478773833
+        },
+        {
+          "model_step_index": 13,
+          "timing": {
+            "source_step_index": 18,
+            "frame_index": 90,
+            "start_ms": 3600,
+            "end_ms": 3800
+          },
+          "logits": [
+            1.450677,
+            -1.348899
+          ],
+          "fake_score": 0.9426529076395228
+        },
+        {
+          "model_step_index": 14,
+          "timing": {
+            "source_step_index": 19,
+            "frame_index": 95,
+            "start_ms": 3800,
+            "end_ms": 4000
+          },
+          "logits": [
+            1.153452,
+            -1.560871
+          ],
+          "fake_score": 0.9378665396954978
+        },
+        {
+          "model_step_index": 15,
+          "timing": {
+            "source_step_index": 20,
+            "frame_index": 100,
+            "start_ms": 4000,
+            "end_ms": 4200
+          },
+          "logits": [
+            1.412637,
+            -0.991259
+          ],
+          "fake_score": 0.9171239109288591
+        },
+        {
+          "model_step_index": 16,
+          "timing": {
+            "source_step_index": 21,
+            "frame_index": 105,
+            "start_ms": 4200,
+            "end_ms": 4400
+          },
+          "logits": [
+            1.403968,
+            -1.018423
+          ],
+          "fake_score": 0.9185188708147632
+        },
+        {
+          "model_step_index": 17,
+          "timing": {
+            "source_step_index": 22,
+            "frame_index": 110,
+            "start_ms": 4400,
+            "end_ms": 4600
+          },
+          "logits": [
+            1.429782,
+            -0.982633
+          ],
+          "fake_score": 0.9177691233882286
+        },
+        {
+          "model_step_index": 18,
+          "timing": {
+            "source_step_index": 23,
+            "frame_index": 115,
+            "start_ms": 4600,
+            "end_ms": 4800
+          },
+          "logits": [
+            1.127546,
+            -1.648539
+          ],
+          "fake_score": 0.9413697378321148
+        },
+        {
+          "model_step_index": 19,
+          "timing": {
+            "source_step_index": 24,
+            "frame_index": 120,
+            "start_ms": 4800,
+            "end_ms": 5000
+          },
+          "logits": [
+            1.614785,
+            -1.031772
+          ],
+          "fake_score": 0.9337984656967471
+        },
+        {
+          "model_step_index": 20,
+          "timing": {
+            "source_step_index": 25,
+            "frame_index": 125,
+            "start_ms": 5000,
+            "end_ms": 5200
+          },
+          "logits": [
+            0.921497,
+            -1.508943
+          ],
+          "fake_score": 0.9191192480017207
+        },
+        {
+          "model_step_index": 21,
+          "timing": {
+            "source_step_index": 26,
+            "frame_index": 130,
+            "start_ms": 5200,
+            "end_ms": 5400
+          },
+          "logits": [
+            1.095616,
+            -1.652897
+          ],
+          "fake_score": 0.9398293146940119
+        },
+        {
+          "model_step_index": 22,
+          "timing": {
+            "source_step_index": 27,
+            "frame_index": 135,
+            "start_ms": 5400,
+            "end_ms": 5600
+          },
+          "logits": [
+            1.429597,
+            -0.976519
+          ],
+          "fake_score": 0.9172924917185769
+        },
+        {
+          "model_step_index": 23,
+          "timing": {
+            "source_step_index": 28,
+            "frame_index": 140,
+            "start_ms": 5600,
+            "end_ms": 5800
+          },
+          "logits": [
+            1.162676,
+            -1.420453
+          ],
+          "fake_score": 0.9297678664600654
+        },
+        {
+          "model_step_index": 24,
+          "timing": {
+            "source_step_index": 29,
+            "frame_index": 145,
+            "start_ms": 5800,
+            "end_ms": 6000
+          },
+          "logits": [
+            -0.928141,
+            0.434504
+          ],
+          "fake_score": 0.20381075675908866
+        },
+        {
+          "model_step_index": 25,
+          "timing": {
+            "source_step_index": 30,
+            "frame_index": 150,
+            "start_ms": 6000,
+            "end_ms": 6200
+          },
+          "logits": [
+            -0.599199,
+            0.864572
+          ],
+          "fake_score": 0.18789123806049687
+        },
+        {
+          "model_step_index": 26,
+          "timing": null,
+          "logits": [
+            0.0,
+            0.0
+          ],
+          "fake_score": null
+        },
+        {
+          "model_step_index": 27,
+          "timing": null,
+          "logits": [
+            0.0,
+            0.0
+          ],
+          "fake_score": null
+        }
+      ]
+    }
+  },
+  "clip_predictions": {
+    "audio": {
+      "logits": [
+        0.36045699999999997,
+        -0.44441285714285717
+      ],
+      "fake_score": 0.6910152258907792,
+      "label": "fake"
+    },
+    "video": {
+      "logits": [
+        0.3625349285714286,
+        -0.34128567857142855
+      ],
+      "fake_score": 0.6690343049612567,
+      "label": "fake"
+    },
+    "multimodal": {
+      "logits": [
+        1.28103,
+        -0.71897
+      ],
+      "fake_score": 0.8807970779778823,
+      "label": "fake"
+    }
+  },
+  "anomaly": {
+    "threshold": 0.7,
+    "summary": "both",
+    "has_simultaneous_anomaly": true,
+    "intervals": [
+      {
+        "start_ms": 1000,
+        "end_ms": 1800,
+        "available_modalities": [
+          "audio",
+          "video"
+        ],
+        "category": "none"
+      },
+      {
+        "start_ms": 1800,
+        "end_ms": 3000,
+        "available_modalities": [
+          "audio",
+          "video"
+        ],
+        "category": "audio_only"
+      },
+      {
+        "start_ms": 3000,
+        "end_ms": 4600,
+        "available_modalities": [
+          "audio",
+          "video"
+        ],
+        "category": "both"
+      },
+      {
+        "start_ms": 4600,
+        "end_ms": 5800,
+        "available_modalities": [
+          "audio",
+          "video"
+        ],
+        "category": "video_only"
+      },
+      {
+        "start_ms": 5800,
+        "end_ms": 6000,
+        "available_modalities": [
+          "audio",
+          "video"
+        ],
+        "category": "none"
+      },
+      {
+        "start_ms": 6000,
+        "end_ms": 6200,
+        "available_modalities": [
+          "video"
+        ],
+        "category": "none"
+      }
+    ]
+  }
+}

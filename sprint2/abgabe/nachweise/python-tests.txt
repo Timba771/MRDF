@@ -1,0 +1,98 @@
++ set -eu
++ .venv-mrdf38/bin/python -B -m sprint2.test_mrdf_ce_cpu
+104 768
+512 768
+PyTorch 1.13.1, device=cpu, seed=0, eval=True
+fusion_encoder_hubert.layers: 0
+video: [2, 3, 4, 100, 100] (torch.float32, cpu)
+audio: [2, 104, 4] (torch.float32, cpu)
+padding_mask: [2, 4] (torch.bool, cpu)
+padding_mask values: [[False, False, False, False], [False, False, False, True]]
+m_logits: [2, 2] (torch.float32, cpu)
+v_cross_embeds: [2, 768] (torch.float32, cpu)
+a_cross_embeds: [2, 768] (torch.float32, cpu)
+v_embeds: [2, 2] (torch.float32, cpu)
+a_embeds: [2, 2] (torch.float32, cpu)
+project_audio: [2, 4, 768] (torch.float32, cpu)
+audio_classifier(sequence): [2, 4, 2] (torch.float32, cpu)
+audio: mean of step logits matches clip logits
+project_video: [2, 4, 768] (torch.float32, cpu)
+video_classifier(sequence): [2, 4, 2] (torch.float32, cpu)
+video: mean of step logits matches clip logits
+PASS: CPU forward and both sequence classifier checks
++ .venv-mrdf38/bin/python -B -m sprint2.test_mrdf_ce_initialization --variant original
+Technical test values only | original | CPU | PyTorch 1.13.1 | seed=0
+config kind: class
+deepcopy(cfg) is cfg: True
+before: class.encoder_layers=12, cfg.encoder_layers=12, cfg.sub_encoder_layers=0, fresh_instance.encoder_layers=12
+104 768
+512 768
+after: class.encoder_layers=0, cfg.encoder_layers=0, cfg.sub_encoder_layers=0, fresh_instance.encoder_layers=12
+fusion layers=0, audio layers=0, video layers=0
+valid step | extractor[0] delta | fusion[0] delta | m_logits delta
+audio t=2 | 0.000000e+00 | 1.853633e-01 | 2.672821e-03
+audio t=63 | 0.000000e+00 | 9.094852e-02 | 3.855050e-03
+audio t=64 | 0.000000e+00 | 0.000000e+00 | 0.000000e+00
+video t=2 | 6.822257e-01 | 1.033884e+00 | 1.427918e-01
+video t=3 | 0.000000e+00 | 4.919630e-02 | 4.678607e-03
+video t=65 | 0.000000e+00 | 2.509308e-02 | 2.102569e-03
+video t=66 | 0.000000e+00 | 0.000000e+00 | 0.000000e+00
+padding probe | audio clip delta | video clip delta | m_logits delta
+mask flag only | 0.000000e+00 | 0.000000e+00 | 6.848693e-03
+audio masked value: clip delta=8.279484e-02, m_logits delta=0.000000e+00, valid projection delta=0.000000e+00, changed valid steps=[]
+audio all-step mean vs valid-only mean: delta=4.191392e-02
+video masked value: clip delta=4.299183e-02, m_logits delta=7.603168e-04, valid projection delta=1.409027e+00, changed valid steps=[3, 4]
+video all-step mean vs valid-only mean: delta=7.533669e-03
+PASS: original initialization, temporal context and padding assertions
++ .venv-mrdf38/bin/python -B -m sprint2.test_mrdf_ce_initialization --variant corrected
+Technical test values only | corrected | CPU | PyTorch 1.13.1 | seed=0
+config kind: instance
+deepcopy(cfg) is cfg: False
+before: class.encoder_layers=12, cfg.encoder_layers=12, cfg.sub_encoder_layers=0, fresh_instance.encoder_layers=12
+104 768
+512 768
+after: class.encoder_layers=12, cfg.encoder_layers=12, cfg.sub_encoder_layers=0, fresh_instance.encoder_layers=12
+fusion layers=12, audio layers=0, video layers=0
+104 768
+512 768
+shared state entries copied: 325
+additional transformer state entries (including aliases): 384
+valid step | extractor[0] delta | fusion[0] delta | m_logits delta
+audio t=2 | 0.000000e+00 | 9.382482e-02 | 7.852182e-03
+audio t=63 | 0.000000e+00 | 8.278352e-02 | 8.407310e-03
+audio t=64 | 0.000000e+00 | 6.307298e-02 | 1.657754e-03
+video t=2 | 6.822257e-01 | 9.246541e-01 | 8.456770e-02
+video t=3 | 0.000000e+00 | 5.409801e-02 | 7.673502e-03
+video t=65 | 0.000000e+00 | 4.580712e-02 | 7.253826e-03
+video t=66 | 0.000000e+00 | 3.881943e-02 | 4.097015e-03
+padding probe | audio clip delta | video clip delta | m_logits delta
+mask flag only | 0.000000e+00 | 0.000000e+00 | 5.044529e-02
+audio masked value: clip delta=8.279484e-02, m_logits delta=0.000000e+00, valid projection delta=0.000000e+00, changed valid steps=[]
+audio all-step mean vs valid-only mean: delta=4.191392e-02
+video masked value: clip delta=4.299183e-02, m_logits delta=3.006047e-02, valid projection delta=1.409027e+00, changed valid steps=[3, 4]
+video all-step mean vs valid-only mean: delta=7.533669e-03
+PASS: corrected initialization, temporal context and padding assertions
++ .venv-visualization/bin/python -B -m unittest -v sprint2.visualization.test_data
+test_clip_logits_and_private_evaluation_join (sprint2.visualization.test_data.VisualizationDataTests.test_clip_logits_and_private_evaluation_join) ... ok
+test_crop_times_padding_and_scores (sprint2.visualization.test_data.VisualizationDataTests.test_crop_times_padding_and_scores) ... ok
+test_demo_media_frame_timestamps_match_both_streams (sprint2.visualization.test_data.VisualizationDataTests.test_demo_media_frame_timestamps_match_both_streams) ... ok
+test_explicit_times_overlap_gaps_inclusive_threshold_and_padded_logits (sprint2.visualization.test_data.VisualizationDataTests.test_explicit_times_overlap_gaps_inclusive_threshold_and_padded_logits) ... ok
+test_schema_shapes_and_synthetic_provenance (sprint2.visualization.test_data.VisualizationDataTests.test_schema_shapes_and_synthetic_provenance) ... ok
+test_score_class_order_and_tie (sprint2.visualization.test_data.VisualizationDataTests.test_score_class_order_and_tie) ... ok
+test_seed_and_checked_in_examples_are_byte_reproducible (sprint2.visualization.test_data.VisualizationDataTests.test_seed_and_checked_in_examples_are_byte_reproducible) ... ok
+test_semantic_validator_rejects_bad_times_masks_scores_means_and_anomalies (sprint2.visualization.test_data.VisualizationDataTests.test_semantic_validator_rejects_bad_times_masks_scores_means_and_anomalies) ... ok
+test_temporal_classification_and_overlap (sprint2.visualization.test_data.VisualizationDataTests.test_temporal_classification_and_overlap) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.219s
+
+OK
++ .venv-mrdf38/bin/python -B -m unittest -v sprint2.visualization.test_mrdf
+test_original_cpu_forward_and_visualization_export (sprint2.visualization.test_mrdf.MRDFVisualizationTests) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.450s
+
+OK
+104 768
+512 768

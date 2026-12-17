@@ -19,7 +19,7 @@ numpy==1.23.0
 omegaconf==2.1.1
 opencv_python==4.8.0.76
 pandas==1.4.1
-Pillow==9.4.0
+# Retain the newer original pin, verified with CPython 3.8 on macOS ARM64.
 Pillow==10.1.0
 psutil==5.9.6
 pyarrow==14.0.1

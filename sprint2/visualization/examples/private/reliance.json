@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "simulated_study",
+  "reference_basis": "synthetic_assignment",
+  "dataset": {
+    "id": "mrdf-demo-scenarios",
+    "version": "1.0.0"
+  },
+  "generator": {
+    "name": "sprint2.visualization.generate",
+    "version": "1.0.0",
+    "seed": 2602
+  },
+  "items": [
+    {
+      "scenario_id": "demo-01",
+      "reference_labels": {
+        "audio": "real",
+        "video": "real",
+        "multimodal": "real"
+      },
+      "shown_ai_label": "real",
+      "recommendation_correct": true
+    },
+    {
+      "scenario_id": "demo-02",
+      "reference_labels": {
+        "audio": "fake",
+        "video": "real",
+        "multimodal": "fake"
+      },
+      "shown_ai_label": "fake",
+      "recommendation_correct": true
+    },
+    {
+      "scenario_id": "demo-03",
+      "reference_labels": {
+        "audio": "real",
+        "video": "fake",
+        "multimodal": "fake"
+      },
+      "shown_ai_label": "real",
+      "recommendation_correct": false
+    },
+    {
+      "scenario_id": "demo-04",
+      "reference_labels": {
+        "audio": "fake",
+        "video": "fake",
+        "multimodal": "fake"
+      },
+      "shown_ai_label": "fake",
+      "recommendation_correct": true
+    },
+    {
+      "scenario_id": "demo-05",
+      "reference_labels": {
+        "audio": "real",
+        "video": "real",
+        "multimodal": "real"
+      },
+      "shown_ai_label": "fake",
+      "recommendation_correct": false
+    }
+  ]
+}

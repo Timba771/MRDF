@@ -1,0 +1,12 @@
+{
+  "release": "demo-explanations-v1",
+  "records": {
+    "general-real": "8d64d4fe5af6dedd73c9e24120bb81439590688cad4c5956dee635b3fc2e69fd",
+    "data-demo-01": "d00f6d2160ad193315c681fe28385f29930dc609cacbbf0004291fb3b9b403e8",
+    "general-fake": "e7e0a66f406ab3426a93fb77e9b159039e9ea92029816b4d105df39e8cfb0d70",
+    "data-demo-02": "492fe45374d518169cccc858ad0de84d909216fcbf1bfba14ae09018337a8e74",
+    "data-demo-03": "41a802d4c8d8aca2fa184773a2f98403fc43a355ab72d2f67eaf3968ff943ffa",
+    "data-demo-04": "590fb62b7b7a0c4ae061e1ae0c17b63d6b957d1d44ccd3816d599cd109dae8b2",
+    "data-demo-05": "f6e368855ef6b641cf9b5c6f7a134e6f3229ceb28f9a29a6fd835552c0eac416"
+  }
+}

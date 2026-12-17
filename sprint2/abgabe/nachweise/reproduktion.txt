@@ -1,0 +1,38 @@
+2026-12-09
+ProductName:		macOS
+ProductVersion:		26.6.2
+BuildVersion:		25G83
+uv 0.13.9 (Homebrew 2026-11-17 aarch64-apple-darwin)
+Python 3.13.7
+v24.14.0
+11.9.0
+ffprobe version 8.0.1 Copyright (c) 2007-2025 the FFmpeg developers
+Basiscommit und Arbeitskopie: cmp der Diagnoseausgaben
+a940af99072fa639fc634c106fea999c9b6f49e63022a4d530be32b6c4f3901a  basis-original.log
+a940af99072fa639fc634c106fea999c9b6f49e63022a4d530be32b6c4f3901a  worktree-original.log
+Generator Seed 2602: Python 3.13 gegen Python 3.8 und Repository-Beispiele
+Keine Unterschiede (Exitcode 0).
+Frische CPU-Umgebung aus der Paketliste
+3.8.20 (default, Oct  2 2024, 16:12:59)
+[Clang 18.1.8 ]
+Pillow 10.1.0
+104 768
+512 768
+PyTorch 1.13.1, device=cpu, seed=0, eval=True
+fusion_encoder_hubert.layers: 0
+video: [2, 3, 4, 100, 100] (torch.float32, cpu)
+audio: [2, 104, 4] (torch.float32, cpu)
+padding_mask: [2, 4] (torch.bool, cpu)
+padding_mask values: [[False, False, False, False], [False, False, False, True]]
+m_logits: [2, 2] (torch.float32, cpu)
+v_cross_embeds: [2, 768] (torch.float32, cpu)
+a_cross_embeds: [2, 768] (torch.float32, cpu)
+v_embeds: [2, 2] (torch.float32, cpu)
+a_embeds: [2, 2] (torch.float32, cpu)
+project_audio: [2, 4, 768] (torch.float32, cpu)
+audio_classifier(sequence): [2, 4, 2] (torch.float32, cpu)
+audio: mean of step logits matches clip logits
+project_video: [2, 4, 768] (torch.float32, cpu)
+video_classifier(sequence): [2, 4, 2] (torch.float32, cpu)
+video: mean of step logits matches clip logits
+PASS: CPU forward and both sequence classifier checks

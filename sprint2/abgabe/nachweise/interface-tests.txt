@@ -1,0 +1,61 @@
+
+> mrdf-visualisierungsinterface@1.2.0 test
+> npm run build && playwright test
+
+
+> mrdf-visualisierungsinterface@1.2.0 prebuild
+> npm run prepare:data
+
+
+> mrdf-visualisierungsinterface@1.2.0 prepare:data
+> tsx scripts/prepare-data.mjs
+
+Validated and staged 5 public scenarios and 7 frozen explanations.
+
+> mrdf-visualisierungsinterface@1.2.0 build
+> npm run typecheck && vite build
+
+
+> mrdf-visualisierungsinterface@1.2.0 typecheck
+> tsc --noEmit
+
+vite v8.4.2 building client environment for production...
+transforming...
+✓ 1834 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                                        0.51 kB │ gzip:   0.33 kB
+dist/assets/plus-jakarta-sans-vietnamese-wght-normal-qRpaaN48.woff2    8.35 kB
+dist/assets/plus-jakarta-sans-latin-ext-wght-normal-DmpS2jIq.woff2    21.72 kB
+dist/assets/plus-jakarta-sans-latin-wght-normal-eXO_dkmS.woff2        27.34 kB
+dist/assets/index-llfHfPQ_.css                                        18.07 kB │ gzip:   6.51 kB
+dist/assets/index-CiTBbv6u.js                                        402.86 kB │ gzip: 124.85 kB
+
+✓ built in 197ms
+
+Running 22 tests using 4 workers
+
+  ✓   4 tests/explanations.spec.ts:17:1 › the frozen release renders all five cases, including no flag, one modality, overlap and disjoint intervals (21ms)
+  ✓   1 tests/data-boundary.spec.ts:11:1 › dev and preview serve the approved public JSON and withhold the private reference file (109ms)
+  ✓   5 tests/explanations.spec.ts:35:1 › generation inputs isolate the general explanation and the technical payload preserves only valid public evidence (97ms)
+  ✓   7 tests/explanations.spec.ts:55:1 › claim validation rejects wrong labels, unsupported or omitted intervals, free evidence, and data revision drift (10ms)
+  ✓   6 tests/data-boundary.spec.ts:32:1 › the production output copies only the allowlisted public files (480ms)
+  ✓   8 tests/data-boundary.spec.ts:54:1 › study projections exclude reference labels and keep the first block blind (78ms)
+  ✓   2 tests/interface.spec.ts:29:1 › loads only the active scenario and updates all three verdicts, series, media, and intervals (818ms)
+  ✓   9 tests/interface.spec.ts:57:1 › a late response cannot overwrite a newer scenario (329ms)
+  ✓  10 tests/interface.spec.ts:82:1 › toggles both lines independently and shows the threshold and all interval categories (505ms)
+  ✓   3 tests/study.spec.ts:51:1 › completes both blocks with four distinct levels and exports five saved responses (2.6s)
+  ✓  11 tests/interface.spec.ts:109:1 › uses the real video clock during playback and pause, on scrubbing and at the edges (1.1s)
+  ✓  13 tests/interface.spec.ts:143:1 › seeks to points by pointer and keyboard and to flagged intervals by both targets (454ms)
+  ✓  14 tests/interface.spec.ts:161:1 › padding and a missing step create no point and no line across the gap (415ms)
+  ✓  12 tests/study.spec.ts:140:1 › withholds absent or modified explanations and restores the same text after retry and reload (1.3s)
+  ✓  15 tests/interface.spec.ts:184:1 › a flagged interval with missing supporting steps is withheld (344ms)
+  ✓  17 tests/interface.spec.ts:197:1 › identifies technical CPU test data and rejects schema-invalid data (371ms)
+  ✓  18 tests/interface.spec.ts:216:1 › the mobile layout keeps the selector, player controls and timeline inside the viewport (470ms)
+  ✓  16 tests/study.spec.ts:172:1 › reload preserves the baseline and a changed recommendation cannot replace a recorded one (1.3s)
+  ✓  19 tests/study.spec.ts:201:1 › validates input on mobile, supports the keyboard and handles a storage failure (311ms)
+  ✓  20 tests/study.spec.ts:224:1 › a stale tab does not overwrite the saved decision from another tab (548ms)
+  ✓  21 tests/study.spec.ts:238:1 › a malformed save reports the issue and requires confirmation to remove it (408ms)
+  ✓  22 tests/study.spec.ts:254:1 › the 20 assigned codes balance scenario, position and support levels (7ms)
+
+  22 passed (8.7s)

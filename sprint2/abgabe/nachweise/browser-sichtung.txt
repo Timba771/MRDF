@@ -1,0 +1,8 @@
+Chromium 151.0.7922.34 dev root MRDF · Videoanalyse
+Visualisierungsdemo 320px Score-Zielbreite 6.0 Player-Ton innerhalb der Karte
+Visualisierungsdemo 390px Score-Zielbreite 6.7 Player-Ton innerhalb der Karte
+Visualisierungsdemo 1440px Score-Zielbreite 16.0 Player-Ton innerhalb der Karte
+Stufe 4 320px Player, Support, Diagramm und Antwort passen
+Stufe 4 390px Player, Support, Diagramm und Antwort passen
+Vollständiger Browser-Durchgang DEMO-02: fünf vollständige Paare, Stufen 1,2,4,3,1
+Download nach Neuladen bytegleich. Keine privaten Referenzfelder. Keine Browser-Ausnahmen.

@@ -25,7 +25,7 @@ from fairseq.models.wav2vec.wav2vec2 import (
 from fairseq.modules import GradMultiply, LayerNorm
 from copy import deepcopy
 
-DBG=True if len(sys.argv) == 1 else False
+DBG = not __package__
 
 if DBG:
     from hubert_pretraining import (

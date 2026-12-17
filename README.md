@@ -1,5 +1,7 @@
 Code for Cross-Modality and Within-Modality Regularization for Audio-Visual DeepFake Detection. ([ICASSP 2024](https://arxiv.org/pdf/2401.05746.pdf))
 
+[Sprint-2-Abgabe mit PDF, Prototyp und Testnachweisen](sprint2/abgabe/README.md)
+
 ## Environemt
 Python=3.8, Pytorch=1.13, pytorch_lightning==1.7.7, CUDA=11.6
 ```

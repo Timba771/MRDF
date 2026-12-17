@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Private synthetic MRDF study references v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "kind", "reference_basis", "dataset", "generator", "items"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "kind": {"const": "simulated_study"},
+    "reference_basis": {"const": "synthetic_assignment"},
+    "dataset": {"$ref": "#/$defs/dataset"},
+    "generator": {"$ref": "#/$defs/generator"},
+    "items": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["scenario_id", "reference_labels", "shown_ai_label", "recommendation_correct"],
+        "properties": {
+          "scenario_id": {"type": "string", "minLength": 1},
+          "reference_labels": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["audio", "video", "multimodal"],
+            "properties": {
+              "audio": {"$ref": "#/$defs/label"},
+              "video": {"$ref": "#/$defs/label"},
+              "multimodal": {"$ref": "#/$defs/label"}
+            }
+          },
+          "shown_ai_label": {"$ref": "#/$defs/label"},
+          "recommendation_correct": {"type": "boolean"}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "label": {"enum": ["fake", "real"]},
+    "dataset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "version"],
+      "properties": {"id": {"type": "string", "minLength": 1}, "version": {"type": "string", "minLength": 1}}
+    },
+    "generator": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "version", "seed"],
+      "properties": {
+        "name": {"type": "string", "minLength": 1},
+        "version": {"type": "string", "minLength": 1},
+        "seed": {"type": "integer"}
+      }
+    }
+  }
+}
