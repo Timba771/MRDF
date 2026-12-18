@@ -25,7 +25,7 @@ Erst werden alle fünf Ersturteile gespeichert. Stufe 1 bleibt ohne Empfehlung, 
 
 ## Grenzen der Demo
 
-Die Ausgaben belegen die Form und Ausführbarkeit der Pipeline. Die Fixture-Empfehlungen und markierten Zeitabschnitte erlauben keine Aussage über echte Manipulationen oder über die Wirkung der Anzeige. Die Browser-Sichtprüfung war heuristisch. Kleine Einzelpunkte sind bei hoher Dichte auf schmalen Displays schwerer antippbar. Die lokalen Demo-URLs sind öffentlich innerhalb des Demo-Servers adressierbar. Der reguläre Ablauf blendet Hinweise erst nach allen Ersturteilen ein und liefert keine privaten Referenzlabels aus. Der Zugang zu FakeAVCeleb wurde beantragt. Die Auswahl echter Studienclips folgt nach der Prüfung der offiziellen Metadaten. [HCI-Prüfung](hci-pruefung.md) · [Anforderungsstatus](anforderungsabgleich.md)
+Die Ausgaben belegen die Form und Ausführbarkeit der Pipeline. Die Fixture-Empfehlungen und markierten Zeitabschnitte erlauben keine Aussage über echte Manipulationen oder über die Wirkung der Anzeige. Die Browser-Sichtprüfung war heuristisch. Kleine Einzelpunkte sind bei hoher Dichte auf schmalen Displays schwerer antippbar. Die lokalen Demo-URLs sind öffentlich innerhalb des Demo-Servers adressierbar. Der reguläre Ablauf blendet Hinweise erst nach allen Ersturteilen ein und liefert keine privaten Referenzlabels aus. Die Projektleitung gab an, den Zugang zu FakeAVCeleb beantragt zu haben. Eine Einreichungsbestätigung liegt in den geprüften Unterlagen nicht vor. Die Auswahl echter Studienclips folgt nach der Prüfung der offiziellen Metadaten. [HCI-Prüfung](hci-pruefung.md) · [Anforderungsstatus](anforderungsabgleich.md)
 
 ## KI-Unterstützung
 
